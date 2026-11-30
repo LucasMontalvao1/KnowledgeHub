@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="KnowledgeHub.Core/KnowledgeHub.Core.csproj" />
+  <Project Path="KnowledgeHub.Infrastructure/KnowledgeHub.Infrastructure.csproj" />
+  <Project Path="KnowledgeHub.Api/KnowledgeHub.Api.csproj" />
+</Solution>

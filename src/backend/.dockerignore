@@ -1,0 +1,8 @@
+**/bin/
+**/obj/
+**/.dotnet/
+**/.nuget/
+appsettings.Local.json
+*.user
+*.suo
+*.log

@@ -1,0 +1,10 @@
+<div class="flex min-h-screen bg-slate-950 text-slate-100">
+  <app-sidebar (openSearch)="openSearch()"></app-sidebar>
+  <main class="ml-64 flex-1 min-h-screen p-8 overflow-y-auto">
+    <div class="max-w-6xl mx-auto">
+      <router-outlet></router-outlet>
+    </div>
+  </main>
+  <!-- Modal de pesquisa global (Ctrl+K) -->
+  <app-quick-search></app-quick-search>
+</div>

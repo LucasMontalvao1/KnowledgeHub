@@ -1,0 +1,73 @@
+## .NET
+bin/
+obj/
+.dotnet/
+.nuget/
+*.user
+*.suo
+*.userosv
+*.userprefs
+*.sln.docstates
+.vs/
+_ReSharper*/
+TestResults/
+appsettings.Local.json
+
+## Storage Local (Arquivos e Anexos)
+storage/originals/*
+!storage/originals/.gitkeep
+storage/attachments/documents/*
+!storage/attachments/documents/.gitkeep
+storage/attachments/procedures/*
+!storage/attachments/procedures/.gitkeep
+
+## Backups Locais
+backups/
+*.bak
+*.dump
+backup_*.sql
+
+## Modelos de IA Locais (ONNX e Tokenizer)
+models/*
+!models/.gitkeep
+
+## Logs & Diagnósticos
+*.log
+*.diag
+api_build.log
+build.log
+diag.log
+infra_diag.log
+
+## Node / Angular / Pnpm
+.npm-cache/
+node_modules/
+dist/
+.angular/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+## Docker & Dados Locais
+.docker/
+postgres_data/
+
+## IDEs e Editores
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+*.swp
+*.swo
+
+## Variáveis de Ambiente e Segredos
+.env
+.env.*
+*.env
+
+## Sistema Operacional
+Thumbs.db
+Desktop.ini
+.DS_Store
